@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Wiki｜LLM 研究小百科</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header"><a href="../index.html">← LLM 研究小百科</a></header>
+  <main>
+    <p class="type">概念</p>
+    <h1>LLM Wiki</h1>
+    <p class="summary">由 LLM 持續建立並維護、互相連結的個人知識庫模式，知識累積在 wiki 裡，而不是每次提問才重新整理。</p>
+    <h2>它是什麼</h2>
+<ul>
+<li>在使用者與原始資料之間，放一層由 LLM 撰寫與維護的 markdown wiki，內容包含摘要、概念頁、實體頁、比較與總覽。（來源：<a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a>）</li>
+<li>新資料進來時，LLM 會閱讀、擷取重點，並整合進既有頁面：更新相關頁、修改主題摘要、標出與舊說法矛盾的地方。（來源：同上）</li>
+<li>作者把它比喻成：Obsidian 是 IDE，LLM 是程式設計師，wiki 是程式碼庫。（來源：同上）</li>
+</ul>
+<h2>分工</h2>
+<ul>
+<li>人：挑選資料、探索方向、提出好問題、思考結果的意義。</li>
+<li>LLM：摘要、交叉引用、歸檔與維護一致性等整理工作。（來源：同上）</li>
+</ul>
+<h2>適用情境</h2>
+<p>作者列舉的情境包括：個人目標與自我整理、長期的主題研究、讀書時逐章建立人物與主題頁、團隊內部知識庫，以及競品分析、旅行規劃、課程筆記等。（來源：同上）</p>
+<h2>淵源</h2>
+<p>作者指出這個想法和 Vannevar Bush 在 1945 年提出的 Memex 概念精神相近：一個私人、經過策展、文件之間的連結和文件本身同樣重要的知識庫；Bush 沒能解決的「誰來維護」，在這裡由 LLM 負責。（來源：同上）</p>
+<h2>我的理解</h2>
+<ul>
+<li>關鍵詞是「累積」：知識整理一次、之後持續更新，而不是每次提問都重新推導。</li>
+<li>本專案是把這個模式套用在「LLM 研究」主題上，並多了一層網站輸出。</li>
+</ul>
+<h2>爭議與待查證</h2>
+<ul>
+<li>這種做法的實際效益（成本、遺漏細節的程度）尚未有可靠的比較資料，待查證。</li>
+</ul>
+<h2>來源</h2>
+<ul>
+<li><a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a></li>
+</ul>
+<h2>相關頁面</h2>
+<ul>
+<li><a href="rag.html">檢索增強生成（RAG, Retrieval-Augmented Generation）</a></li>
+<li><a href="three-layer-architecture.html">三層架構（Three-Layer Architecture）</a></li>
+<li><a href="wiki-operations.html">收錄、提問與健檢（Ingest, Query, Lint）</a></li>
+<li><a href="rag-vs-llm-wiki.html">RAG 與 LLM Wiki 的比較</a></li>
+</ul>
+    <p class="updated">最後更新：2026-11-29</p>
+  </main>
+</body>
+</html>

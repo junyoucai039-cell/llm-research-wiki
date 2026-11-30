@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>目錄與日誌（index.md and log.md）｜LLM 研究小百科</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header"><a href="../index.html">← LLM 研究小百科</a></header>
+  <main>
+    <p class="type">概念</p>
+    <h1>目錄與日誌（index.md and log.md）</h1>
+    <p class="summary">index.md 是依分類列出所有頁面的目錄，log.md 是只新增不修改的時間紀錄。</p>
+    <h2>index.md</h2>
+<ul>
+<li>以內容為導向：列出 wiki 中每一頁，附連結與一句話摘要，也可加上日期或來源數量等資訊，並依分類（實體、概念、來源等）整理。</li>
+<li>LLM 每次收錄都會更新它；回答問題時，先讀目錄找到相關頁面，再深入閱讀。</li>
+<li>作者表示在中等規模（約 100 份資料、數百頁）時效果不錯，可以不必建置以向量嵌入為基礎的檢索系統。
+（來源：<a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a>）</li>
+</ul>
+<h2>log.md</h2>
+<ul>
+<li>依時間順序、只能新增的紀錄，內容包括收錄、提問與健檢。</li>
+<li>作者建議每筆紀錄用固定前綴開頭，例如「## [日期] ingest | 標題」，這樣就能用簡單的指令列工具查詢最近幾筆。
+（來源：同上）</li>
+</ul>
+<h2>我的理解</h2>
+<ul>
+<li>兩者分工不同：index 讓 AI「找得到」，log 讓人和 AI「知道發生過什麼」。本專案的 <code>wiki/log.md</code> 沿用這個前綴格式。</li>
+</ul>
+<h2>爭議與待查證</h2>
+<ul>
+<li>規模上限來自作者個人經驗，待查證（見 <a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a>）。</li>
+</ul>
+<h2>來源</h2>
+<ul>
+<li><a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a></li>
+</ul>
+<h2>相關頁面</h2>
+<ul>
+<li><a href="wiki-operations.html">收錄、提問與健檢（Ingest, Query, Lint）</a></li>
+<li><a href="three-layer-architecture.html">三層架構（Three-Layer Architecture）</a></li>
+</ul>
+    <p class="updated">最後更新：2026-11-29</p>
+  </main>
+</body>
+</html>

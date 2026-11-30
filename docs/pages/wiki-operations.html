@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>收錄、提問與健檢（Ingest, Query, Lint）｜LLM 研究小百科</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header"><a href="../index.html">← LLM 研究小百科</a></header>
+  <main>
+    <p class="type">概念</p>
+    <h1>收錄、提問與健檢（Ingest, Query, Lint）</h1>
+    <p class="summary">LLM Wiki 的三種日常操作：把新資料整合進 wiki、對 wiki 提問並把好答案存回，以及定期檢查品質。</p>
+    <h2>收錄（ingest）</h2>
+<ul>
+<li>把新資料放進 raw，請 LLM 處理。範例流程：閱讀資料、和使用者討論重點、寫摘要頁、更新索引、更新相關的實體與概念頁，最後在日誌新增一筆紀錄。</li>
+<li>一份資料可能影響 10 到 15 個頁面。作者個人偏好一次收錄一份、全程參與；也可以批次收錄、減少監督。流程由使用者自行決定，並寫進規則文件。
+（來源：<a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a>）</li>
+</ul>
+<h2>提問（query）</h2>
+<ul>
+<li>對 wiki 提問，LLM 搜尋並閱讀相關頁面，綜合出附引用的答案。答案可以是頁面、比較表、簡報、圖表等形式。</li>
+<li>好的答案可以存回 wiki 成為新頁，讓探索的成果也累積起來。
+（來源：同上）</li>
+</ul>
+<h2>健檢（lint）</h2>
+<ul>
+<li>定期請 LLM 檢查：頁面之間的矛盾、被新資料取代的過時說法、沒有任何連入連結的孤兒頁、被提到卻沒有自己頁面的重要概念、缺少的交叉引用，以及可以用網路搜尋補上的資料缺口。</li>
+<li>LLM 也適合建議下一步可以調查的問題與找哪些來源。
+（來源：同上）</li>
+</ul>
+<h2>我的理解</h2>
+<ul>
+<li>本專案在 <code>AGENTS.md</code> 第 6 節把這三種操作寫成步驟，並加上「先給計畫、同意才動手」與「健檢只列清單不直接改」兩條自己的規則，這兩條不是原文的內容。</li>
+</ul>
+<h2>爭議與待查證</h2>
+<ul>
+<li>尚無。</li>
+</ul>
+<h2>來源</h2>
+<ul>
+<li><a href="karpathy-llm-wiki-2026.html">Karpathy 的 LLM Wiki 想法文件（Karpathy's LLM Wiki）</a></li>
+</ul>
+<h2>相關頁面</h2>
+<ul>
+<li><a href="index-and-log.html">目錄與日誌（index.md and log.md）</a></li>
+<li><a href="three-layer-architecture.html">三層架構（Three-Layer Architecture）</a></li>
+</ul>
+    <p class="updated">最後更新：2026-11-29</p>
+  </main>
+</body>
+</html>
